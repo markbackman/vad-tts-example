@@ -2,9 +2,9 @@
 
 Here’s how it works:
 
-- Speech input is detected by VAD. Once the VAD detects a user has stopped speaking (set to 0.8sec of silence, but you can modify), it pushes a VADUserStoppedSpeakingFrame.
-- There’s a custom FrameProcessor that looks for that frame. When received, it pushes a TTSSpeakFrame, which is a way to directly tell the TTS what to say. In my example, it just says one thing, but you can get as complicated as you’d like.
-- Then, the TTS service handles the TTSSpeakFrame and uses it to generate audio.
+- Speech input is detected by VAD. Once the VAD detects a user has stopped speaking (set to 0.8sec of silence, but you can modify), it pushes a `VADUserStoppedSpeakingFrame`.
+- There’s a custom `FrameProcessor` that looks for that frame. When received, it pushes a `TTSSpeakFrame`, which is a way to directly tell the TTS what to say. In my example, it just says one thing, but you can get as complicated as you’d like.
+- Then, the TTS service handles the `TTSSpeakFrame` and uses it to generate audio.
 
 ### Prerequisites
 
